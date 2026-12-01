@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Raster Graphics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="logo-link" href="../index.html">
+    <svg class="logo"
+         viewBox="0 0 600 400"
+         xmlns="http://www.w3.org/2000/svg">
+  
+      <title>Ziqi Wei's web design projects</title>
+  
+      <path
+        fill-rule="evenodd"
+        d="
+          M100 40
+          H500
+          Q540 40 540 80
+          V250
+          Q540 330 300 380
+          Q60 330 60 250
+          V80
+          Q60 40 100 40
+          Z
+  
+          M150 130
+          H260
+          V155
+          L190 235
+          H260
+          V260
+          H150
+          V235
+          L220 155
+          H150
+          Z
+  
+          M310 130
+          H340
+          L360 220
+          L385 150
+          L410 220
+          L430 130
+          H460
+          L425 260
+          H400
+          L385 205
+          L370 260
+          H345
+          Z
+        "
+      />
+    </svg>
+  </a>
+  <main>
+    <img
+      id="raster-image"
+      src="myphoto480.png"
+      srcset="myphoto480.png 1x, myphoto960.png 2x, myphoto1440.png 3x"
+      width="480"
+      height="640"
+      alt="A cutout image of myself"
+    >
+  </main>
+
+  <script src="raster.js"></script>
+</body>
+</html>

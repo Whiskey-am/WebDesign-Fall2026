@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Ziqi Wei</title>
+    <style>
+      @font-face {
+        font-family: "StM";
+        src: url(fonts/GoudyStM-webfont.woff);
+      }
+      @font-face {
+        font-family: "StM Italic";
+        src: url(fonts/GoudyStM-Italic-webfont.woff);
+      }
+      body{
+        font-family: 'StM';
+        background-color: bisque;
+        line-height: 1.3em;
+      }
+      h1{
+        font-family: 'StM Italic';
+        font-size: 2.5em;
+        text-align: center;
+      }
+      p{
+        text-align: center;
+      }
+      li{
+        margin: 2px;
+      }
+      .logo {
+        width: 80px;
+        height: auto;
+        fill: var(--logo-color, black);
+      }
+
+      .logo-link:hover .logo {
+        fill: red;
+      }
+
+      .logo-link:active .logo {
+        fill: orange;
+      }
+
+      .logo.class-day {
+        fill: var(--class-day-color, #245ea8);
+      }
+
+      #color-mode-button {
+        display: block;
+        margin: 1rem auto;
+        padding: 0.5rem;
+
+        color: inherit;
+        background-color: transparent;
+        border: 1px solid currentColor;
+        border-radius: 50%;
+        cursor: pointer;
+      }
+
+      #color-mode-button svg {
+        display: block;
+      }
+
+      body.dark-mode {
+        background-color: #1e1b18;
+        color: #eee8dd;
+
+        --logo-color: #eee8dd;
+        --class-day-color: #9ac4ff;
+      }
+
+      body.dark-mode a {
+        color: #9ac4ff;
+      }
+    </style>
+  </head>
+  <body>
+    <a class="logo-link" href="./index.html">
+      <svg id="portfolio-logo"
+           class="logo"
+           viewBox="0 0 600 400"
+           xmlns="http://www.w3.org/2000/svg">
+    
+        <title>Ziqi Wei's web design projects</title>
+    
+        <path
+          fill-rule="evenodd"
+          d="
+            M100 40
+            H500
+            Q540 40 540 80
+            V250
+            Q540 330 300 380
+            Q60 330 60 250
+            V80
+            Q60 40 100 40
+            Z
+    
+            M150 130
+            H260
+            V155
+            L190 235
+            H260
+            V260
+            H150
+            V235
+            L220 155
+            H150
+            Z
+    
+            M310 130
+            H340
+            L360 220
+            L385 150
+            L410 220
+            L430 130
+            H460
+            L425 260
+            H400
+            L385 205
+            L370 260
+            H345
+            Z
+          "
+        />
+      </svg>
+    </a>
+
+    <button
+      type="button"
+      id="color-mode-button"
+      aria-label="Toggle dark mode"
+      aria-pressed="false"
+    >
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        aria-hidden="true"
+      >
+        <circle cx="12" cy="12" r="4" fill="currentColor" />
+
+        <path
+          d="
+            M12 2v2
+            M12 20v2
+            M2 12h2
+            M20 12h2
+            M5 5l1.5 1.5
+            M17.5 17.5L19 19
+            M5 19l1.5-1.5
+            M17.5 6.5L19 5
+          "
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+        />
+      </svg>
+    </button>
+
+    <h1>This is a website</h1>
+    <p><p>Hi, my name is Ziqi Wei. I am a Computer Science student at NYU Shanghai and I am currently studying away in New York.</p></p>
+    <p id="daily-message"></p>
+    <ul>
+      <li><a href="me/index.html">HTML</a></li>
+      <li><a href="me/index.html">CSS</a></li>
+      <li><a href="raster/index.html">Raster Graphics</a></li>
+      <li><a href="logo.svg">Vector Graphics</a></li>
+      <li><a href="pagelayout/index.html">Page Layout</a></li>
+      <li><a href="responsive/index.html">Responsive Design</a></li>
+      <li><a href="raster/index.html">JavaScript Control</a></li>
+      <li><a href="behavior/index.html">JavaScript Interaction</a></li>
+      <li>Final Project</li>
+    </ul>
+  <script src="portfolio.js"></script>
+  </body>
+</html>

@@ -1,0 +1,75 @@
+@font-face {
+  font-family: 'StM';
+  src: url('../../fonts/GoudyStM-webfont.woff');
+}
+
+body {
+  background-color: bisque;
+  font-family: 'StM', serif;
+  margin-left: 3%;
+  margin-right: 3%;
+}
+
+h1 {
+  font-family: 'StM', serif;
+  font-size: 2.5em;
+}
+
+h2, h3 {
+  font-family: 'StM', serif;
+  font-size: 1.5em;
+}
+
+p {
+  font-family: 'StM', serif;
+  font-size: 1em;
+}
+
+footer{
+  text-align: center;
+  font-size: smaller;
+}
+
+a:link {
+  color: blue;
+}
+
+a:visited {
+  color: gray;
+  text-decoration: none;
+}
+
+a:hover {
+  color: red;
+  text-decoration: none;
+  background-color: yellow;
+}
+
+a:active {
+  color: orange;
+  font-size: 120%;
+}
+
+.subtitle{
+  text-align: center;
+}
+
+.navlink{
+  margin: 5px;
+}
+
+nav{
+  border-top: 1px solid black;
+  display: flex;
+}
+.logo {
+  width: 80px;
+  height: auto;
+  fill: black;
+}
+.logo-link:hover .logo {
+  fill: red;
+}
+.logo-link:active .logo {
+  fill: orange;
+}
